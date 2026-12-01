@@ -75,7 +75,7 @@ jobs:
           tar -xzf "${cli_dir}/${archive}" -C "$cli_dir"
           echo "${cli_dir}" >> "$GITHUB_PATH"
 
-      - uses: cachix/install-nix-action@v31
+      - uses: cachix/install-nix-action@v32
 
       - name: Render n8n Deployments
         run: |
@@ -125,7 +125,7 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: cachix/install-nix-action@v31
+      - uses: cachix/install-nix-action@v32
 
       # Evaluates every nixosConfiguration (hl-gw-01) without building it.
       - name: Check flake
